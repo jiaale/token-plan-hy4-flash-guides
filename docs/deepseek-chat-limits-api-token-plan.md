@@ -79,4 +79,4 @@ API access has limits too. An authentication problem, an empty balance, and rate
 
 Documentation checked November 17, 2026. This guide was prepared with AI assistance and checked against the linked documentation. The configuration has not been tested in a live end-to-end Cline session.
 
-[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?lang=en&pg=&fromSource=intl.25875112.25875112.25875112&utm_medium=cpc&utm_id=intl.25875112.25875112.25875112
+[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?fromSource=intl.25923849.25923849.25923849&utm_medium=cpc&utm_id=intl.25923849.25923849.25923849
