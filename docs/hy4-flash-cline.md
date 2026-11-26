@@ -155,4 +155,4 @@ Try a focused change in a small existing project, such as adding a unit test or 
 
 This tutorial is maintained for Tencent Cloud Token Plan developer education and promotion. TokenHub provides the underlying platform. Product links include campaign attribution parameters.
 
-[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?lang=en&pg=&fromSource=intl.25875112.25875112.25875112&utm_medium=cpc&utm_id=intl.25875112.25875112.25875112
+[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?fromSource=intl.25923849.25923849.25923849&utm_medium=cpc&utm_id=intl.25923849.25923849.25923849
