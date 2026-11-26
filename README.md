@@ -89,4 +89,4 @@ Maintained on a personal GitHub account for Tencent Cloud Token Plan developer e
 
 **Documentation checked: November 16, 2026.** These guides are based on public product documentation. A live end-to-end Cline test has not yet been completed for this revision; no benchmark or cost-saving results are claimed.
 
-[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?lang=en&pg=&fromSource=intl.25875112.25875112.25875112&utm_medium=cpc&utm_id=intl.25875112.25875112.25875112
+[tokenplan]: https://www.tencentcloud.com/act/pro/tokenhub?fromSource=intl.25923849.25923849.25923849&utm_medium=cpc&utm_id=intl.25923849.25923849.25923849
